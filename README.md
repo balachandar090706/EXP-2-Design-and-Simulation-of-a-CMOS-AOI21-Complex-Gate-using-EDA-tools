@@ -72,20 +72,10 @@ To design and simulate Y=(A+BC)' circuit using Synopsys EDA tools, analyze its e
 ## Output
 #### 1.Transient Analysis
 
-<img width="1600" height="841" alt="WhatsApp Image 2026-10-27 at 12 21 10 PM" src="https://github.com/user-attachments/assets/bd160731-a49b-47fe-80b8-a598e09da0bc" />
+<img width="1043" height="460" alt="Screenshot 2026-12-11 155008" src="https://github.com/user-attachments/assets/391e4764-0bac-4680-84b7-1a25bdcad7c9" />
 
 
 ## Results:
 
 1.	Successfully designed the CMOS logic schematic using Synopsys EDA tools.
 2.	The circuit functionality was verified using transient analysis by applying different combinations of input signals A, B and C. The simulated output response was found to match the expected truth table.
-
-
-
-
-
-
-
-
-
-
